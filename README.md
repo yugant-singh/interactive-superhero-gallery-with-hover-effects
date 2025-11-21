@@ -1,6 +1,7 @@
 # Superhero Gallery - Interactive Hover Effect
 # 📋 Project Overview
 This project is an interactive superhero gallery webpage featuring four Marvel superheroes (Ironman, Spiderman, Captain America, and Hulk) with a custom cursor effect that displays character images on hover.
+# Live-Demo - https://interactive-superhero-gallery-with.vercel.app/
 
 #  Features
 * Interactive Hover Effects: Each superhero section reveals a character image when hovered
@@ -20,11 +21,6 @@ Four .elem div containers, each containing:
 Character name as <h1>
 Character image as <img>
 
-CSS Styling
-Layout: Full-viewport dark background with divided sections
-Typography: White text with blend mode difference effect
-Images: Circular, positioned absolutely with smooth opacity transitions
-Responsive: Media queries for mobile devices (max-width: 768px)
 
 # JavaScript Functionality
 * Event Listeners: mouseenter, mouseleave, and mousemove
